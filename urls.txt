@@ -1,0 +1,4 @@
+# Uma URL por linha. Linhas começando com # são ignoradas.
+# URL base: https://freitasleiloeiro.com.br
+# Para outros filtros: pesquise no site, copie o endereço e cole abaixo.
+https://www.freitasleiloeiro.com.br/Leiloes/Pesquisar?query=&categoria=1
