@@ -31,11 +31,6 @@ jobs:
         run: |
           pip install -r requirements.txt
           playwright install --with-deps chromium
-      - name: Instalar a IA local
-        run: |
-          curl -fsSL https://ollama.com/install.sh | sh
-          timeout 60 sh -c 'until ollama list >/dev/null 2>&1; do sleep 2; done'
-          ollama pull qwen2.5:3b
       - name: Coletar e analisar
         run: python scraper.py
       - name: Salvar index.html na main
